@@ -11,9 +11,9 @@ fd.tar.gz:
   object_id: 53cd6bd2-0f9c-44c3-590e-f7e7bbaad72a
   sha: sha256:7e2d07fa2b8807642aaec67b7e2972a9fbe4db26fcb340a7372392db42b26694
 fping.tar.gz:
-  size: 215522
-  object_id: b0b92358-42a0-46a3-511e-b4b4f0040876
-  sha: sha256:15c4e32b6c55ff105bafe03e8c91c7ca1b2eda31bf9a7127326bb87887ee18fe
+  size: 240438
+  object_id: f6b5d859-c053-48f1-5b9a-9b1e73878a6a
+  sha: sha256:fb5a15e1ad5ce8f287383d985ba18818c83d2460c7a5df4f65b2362300035d93
 jq:
   size: 2267912
   object_id: 90e92a0c-ce56-4698-4511-90c1a53cd45e
